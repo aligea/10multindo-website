@@ -1,0 +1,1038 @@
+body {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  line-height: 24px;
+  color: #666;
+  background-color: #fff;
+}
+
+@font-face {
+	font-family: 'Avenir LT Std 35 Light Oblique';
+	src: url('../fonts/Avenir LT Std 35 Light Oblique');
+	src: url('../fonts/Avenir LT Std 35 Light Oblique.eot') format('embedded-opentype'), url('../fonts/Avenir LT Std 35 Light Oblique.woff2') format('woff2'), url('../fonts/Avenir LT Std 35 Light Oblique.woff') format('woff'), url('../fonts/Avenir LT Std 35 Light Oblique.ttf') format('truetype'), url('../fonts/Avenir LT Std 35 Light Oblique.svg') format('svg');
+	font-style: normal
+}
+
+@font-face {
+	font-family: 'Avenir LT Std 35 Light';
+	src: url('../fonts/Avenir LT Std 35 Light');
+	src: url('../fonts/Avenir LT Std 35 Light.eot') format('embedded-opentype'), url('../fonts/Avenir LT Std 35 Light.woff2') format('woff2'), url('../fonts/Avenir LT Std 35 Light.woff') format('woff'), url('../fonts/Avenir LT Std 35 Light.ttf') format('truetype'), url('../fonts/Avenir LT Std 35 Light.svg') format('svg');
+	font-style: normal
+}
+
+h1, h2, h4, h6 {
+  color: #fff;
+  font-family:'Avenir LT Std 35 Light Oblique';
+}
+
+h3, h5{
+	font-family:'Avenir LT Std 35 Light';
+	color:#FFFFFF;
+}
+
+h2 {
+  font-size: 30px;
+  margin-bottom: 20px;
+}
+
+h3 {
+  font-size: 16px;
+}
+
+
+a {
+  text-decoration: none;
+  -webkit-transition: 300ms;
+  -moz-transition: 300ms;
+  -o-transition: 300ms;
+  transition: 300ms;
+}
+
+a:focus, 
+a:hover {
+  text-decoration: none;
+  outline: none
+}
+
+section {
+  /*padding: 40px 0;*/
+}
+
+.heading {
+  padding-bottom:90px;
+}
+
+
+a:active {
+	background: none;
+}
+
+#header {
+	
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+#header div {
+	margin: 0 auto;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 41px 10px 27px;
+}
+#header div a.logo {
+	float: left;
+	margin: 0 0 0 10%;
+	padding: 0;
+	width: 30%;
+	position:absolute;
+}
+#header div a.logo img {
+	display: block;
+	margin: 0;
+	padding: 0;
+	width: 50%;
+}
+
+#header div ul {
+	display: inline-block;
+	float: right;
+	list-style: none outside none;
+	margin: 0 100px;
+	padding: 5% 0 0;
+	text-align: center;
+	width: 50%;
+}
+#header div ul li {
+	display: inline-block;
+	float: right; /* Needed for IE7 and old versions */
+	margin: 0 5%;
+	font-weight:bold;
+	padding: 0;
+	position: relative;
+	width: auto;
+}
+#header div ul li a {
+	color: #ffffff;
+	font-size: 15px;
+	font-weight: normal;
+	line-height: 15px;
+	margin: 0;
+	padding: 0;
+	text-align: right;
+	text-transform: uppercase;
+}
+#header div ul li.selected a, #header div ul li.selected a:hover {
+	color: #cb3362;
+}
+#header div ul li a:hover, #header div ul li.menu:hover ul li a {
+	color: gray;
+}
+#header div ul li ul li a {
+	color: #cb3362;
+	font-size: 15px;
+	font-weight: normal;
+	line-height: 15px;
+	margin: 0;
+	padding: 0;
+	text-align: center;
+	text-transform: uppercase;
+}
+#header div ul li.menu {
+	min-height: 35px;
+	z-index: 80;
+}
+#header div ul li.menu ul {
+	display: block;
+	float: none;
+	left: -99999px;
+	margin: 0;
+	padding: 0;
+	position: absolute;
+	top: 24px;
+	width: 106px;
+	z-index: 90;
+}
+#header div ul li.menu:hover ul.primary, #header div ul li.menu ul#selected.primary {
+	left: -30px;
+}
+#header div ul li.menu:hover ul.secondary, #header div ul li.menu ul#selected.secondary {
+	left: -20px;
+}
+#header div ul li.menu ul li {
+	float: none;
+	margin: 0;
+	padding: 0;
+}
+
+#body.home {
+	margin: 100px 0 50px 0 ;
+	overflow: hidden;
+	padding: 0;
+	float:right;
+	position:relative;
+	width: 63%;
+}
+
+#body.home div.header {
+	margin: 0;
+	max-width: none;
+	overflow: hidden;
+	padding: 0;
+	width: 50%;
+}
+#body.home div.header img {
+	display: block;
+	margin: 0 0 0 0;
+	padding: 0;
+	position: relative;
+	width: 90%;
+}
+
+
+
+
+/*************************
+********Home CSS**********
+**************************/
+
+
+.carousel-fade .carousel-inner .item {
+  opacity: 0;
+  -webkit-transition-property: opacity;
+  transition-property: opacity;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 2037px;
+}
+
+.carousel-fade .carousel-inner .item:after {
+  content: " ";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+}
+
+.carousel-fade .carousel-inner .active {
+  opacity: 1;
+}
+.carousel-fade .carousel-inner .active.left,
+.carousel-fade .carousel-inner .active.right {
+  left: 0;
+  opacity: 0;
+  z-index: 1;
+}
+.carousel-fade .carousel-inner .next.left,
+.carousel-fade .carousel-inner .prev.right {
+  opacity: 1;
+}
+.carousel-fade .carousel-control {
+  z-index: 2;
+}
+
+.left-control, .right-control {
+  position: absolute;
+  top: 50%;
+  height: 51px;
+  width: 51px;
+  line-height: 48px;
+  border-radius: 50%;
+  border:1px solid #fff;  
+  z-index: 20;
+  font-size: 24px;
+  color: #fff;
+  text-align: center;
+  -webkit-transition: all 0.5s ease;
+  -moz-transition: all 0.5s ease;
+  -ms-transition: all 0.5s ease;
+  -o-transition: all 0.5s ease;
+  transition: all 0.5s ease;
+}
+
+.left-control {
+  left: -51px
+} 
+
+.right-control {
+  right: -51px;
+}
+
+.left-control:hover, 
+.right-control:hover {
+  color: #fff;
+}
+
+#home-slider:hover .left-control {
+  left:30px
+} 
+
+#home-slider:hover .right-control {
+  right:30px
+}
+
+#home-slider .fa-angle-down {
+  position: relative;
+  left: 50%;
+  bottom: 50px;
+  color: #fff;
+  display: inline-block;
+  width: 24px;
+  margin-left: -12px;
+  font-size: 24px;
+  line-height: 24px;
+  z-index: 999;
+  -webkit-animation: bounce 3000ms infinite;
+  animation: bounce 3000ms infinite;
+}
+
+.navbar-right li a {
+  color: #fff;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 600;
+  padding-top: 30px;
+  padding-bottom: 30px;
+}
+
+.navbar-right li.active a {
+  background-color: rgba(0,0,0,.2);
+}
+
+.navbar-brand h1 {
+  margin-top: 5px;
+}
+
+/*************************
+********Service CSS*******
+**************************/
+
+.services {
+  background-image: url(../images/backgroud-about.png);
+  background-size: 100% 100%;
+  padding: 0; 
+}
+
+#sepuluh{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 50%;
+}
+
+#sepuluh div {
+	margin: 0 auto;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 0;
+}
+
+#sepuluh div a.logo {
+	float: left;
+	margin: 0 0 0 30px;
+	padding: 0;
+	width: 50%;
+}
+
+#sepuluh div a.logo img {
+	display: block;
+	margin: 0;
+	padding: 0;
+	width: 50%;
+}
+
+#about1{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+
+#about1 div {
+	margin: 0 auto;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 0;
+}
+#about1 div a.logo {
+	float: right;
+	margin: 0 0 0 0;
+	padding: 0;
+	width: 70%;
+}
+
+#about1 div a.logo img {
+	display: block;
+	margin: 0;
+	padding: 0 0 0 30px;
+	width: 55%;
+	float:right;
+}
+
+#duns{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+
+#duns div {
+	margin: 0 auto;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 0;
+}
+#duns div a.logo {
+	float: right;
+	margin: 0 0 0 0;
+	padding: 0;
+	width: 50%;
+}
+
+#duns div a.logo img {
+	display: block;
+	margin: 0;
+	padding: 0 0 0 30px;
+	width: 55%;
+	float:right;
+}
+
+#about-text{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+
+#about-text div {
+	margin: 0;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 0;
+}
+#about-text div a.logo {
+	margin: 0 0 0 0;
+	padding: 0;
+	width: 100%;
+}
+
+#about-text div a.logo img {
+	display: block;
+	margin: 0 0 0 0;
+	padding: 0 10% 0 20%;
+	width: 90%;
+	
+}
+
+#about2{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+
+#about2 div {
+	margin: 0;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 0;
+}
+#about2 div a.logo {
+	margin: 0;
+	padding: 0;
+	width: 70%;
+	float:left;
+}
+
+#about2 div a.logo img {
+	display: block;
+	margin: 0;
+	padding: 0;
+	width: 55%;
+	
+}
+
+
+
+/*************************
+********portfolio CSS*****
+**************************/
+#contactus{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 50%;
+}
+
+#contactus div {
+	margin: 0 auto;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 0;
+}
+
+#contactus div a.logo {
+	float: left;
+	margin: 0 0 0 60px;
+	padding: 0;
+	width: 50%;
+}
+
+#contactus div a.logo img {
+	display: block;
+	margin: 0;
+	padding: 0;
+	width: 50%;
+}
+
+/*************************
+**********Contact CSS*****
+**************************/
+
+#contact {
+  padding-top: 45px;
+  padding-bottom: 0;
+}
+
+#google-map {
+  height: 300px;
+  padding-bottom:20%;
+}
+
+#contact_us {
+  padding-bottom: 0; 
+}
+
+#contact-us .heading {
+  padding-top: 95px;
+}
+
+#alamat{
+	text-align:right;
+	font-size:100%;
+	padding: 0 2% 0 0;
+	margin:5% 0 10% 10%;
+	max-height:100%;
+}
+
+.form-control {
+  background-color: transparent;
+  border-color: #1A1919;
+  height: 30px;
+  border-radius: 0;
+  box-shadow: none;
+  color:#000;
+}
+
+textarea.form-control {
+  min-height: 180px;
+  resize:none;
+  color:#000;
+}
+
+.form-group {
+  margin-bottom: 30px;
+  color:#000000;
+}
+
+.contact-info {
+  padding-left:70px;
+  font-weight: 300;
+}
+
+ul.address {
+  margin-top: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.contact-info ul li {
+  margin-bottom: 8px;
+}
+
+.contact-info ul li a {
+  color: #000;
+}
+
+.btn-submit {
+  display: block;
+  padding: 12px;
+  width: 100%;
+  color: #fff;
+  border:0;
+  margin-top: 40px;
+  background-color:#595252;
+}
+
+.btn-submit:hover{
+	background-color:#000000;
+}
+
+/* SUPPORT*/
+#support{
+  background-image: url(../images/background2.jpg);
+  background-size: 100% 100%;
+  padding: 0 0 15% 0; 
+}
+
+#ptmsi{
+	margin: 0;
+	padding: 0;
+	position: relative;
+	width: 100%;
+}
+
+#ptmsi div {
+	margin: 0;
+	max-width: 100%;
+	overflow: hidden;
+	padding: 15% 30% 0 30%;
+}
+#ptmsi div a.logo {
+	margin: 0 0 0 0;
+	padding: 0;
+	width: 50%;	
+}
+
+#ptmsi div a.logo img {
+	display: block;
+	margin: 0 0 0 9%;
+	padding: 0;
+	width: 80%;
+	
+}
+
+#row{
+	margin:0 auto;
+	padding:0;
+	width:100%;
+	position:relative;
+}
+
+#row div{
+	margin: 0 auto;
+	max-width: 60%;
+	overflow: hidden;
+	padding: 8% 10px 27px;
+}
+
+
+#c1,#c3{
+	width:35%;
+}
+
+#c1{
+	float:left;
+}
+#c1 div{
+	margin :0;
+	padding : 0;
+	width:40%;
+	float:right;
+}
+#c1 div input.faq{
+	margin:0;
+	padding:0 0 16% 0;
+	width:23%;
+	float:left;
+}
+#c1 div a.faq{
+	margin:0;
+	padding:0 0 16% 0;
+	width:23%;
+}
+
+#c1 div a.faq img{
+	margin:0;
+	padding:0 0 16% 0;
+	width:23%;
+}
+
+#c1 div input.tos{
+	margin:0;
+	padding:0;
+	width:100%;
+	float:left;
+}
+#c1 div a.tos{
+	margin:0;
+	padding:0;
+	width:100%;
+}
+
+#c1 div a.tos img{
+	margin:0;
+	padding:0 0 10% 0;
+	width:92%;
+}
+
+#c3{
+	float:right;
+}
+
+#c3 div{
+	margin :0 0 0 0;
+	padding : 0 0 30% 0;
+	width:35%;
+	float:left;
+}
+
+#c3 div input.jobs{
+	margin:0;
+	padding:0 0 20% 0;
+	width:33%;
+	float:right;
+}
+
+#c3 div a.jobs{
+	margin:0;
+	padding:0;
+	width:50%;
+}
+
+#c3 div a.jobs img{
+	margin:0;
+	padding:0 0 18% 0;
+	width:30%;
+	float:right;
+}
+
+#c3 div input.pp{
+	margin:0;
+	padding:0 auto;
+	width:100%;
+	float:right;
+}
+
+#c3 div a.pp img{
+	margin:0;
+	padding:0 0 10% 0;
+	width:90%;
+	float:right;
+}
+
+
+#c2{
+	width:30%;
+	float:left;
+}
+
+#c2 div{
+	margin :0 0 0 10%;
+	padding : 0;
+	max-width:100%;
+}
+
+#c2 div ul{
+	display:inline;
+	margin: 0 auto;
+	padding:0;
+}
+
+#c2 div ul li{
+	display:inline;
+	margin: 0 auto;
+	padding:0;
+}
+
+#c2 div ul li img{
+	margin: 0 10%;
+	padding:0;
+	width:10%;
+}
+
+#c2 div ul li img.google{
+	margin: 0 4%;
+	padding:0 0 0 0;
+	width:12%;
+}
+
+#c2 div ul li img.instg{
+	margin: 0 4%;
+	padding:0 0 1% 0;
+	width:10%;
+}
+
+#c2 div ul li img.fb{
+	margin: 0 4%;
+	padding:0 0 1% 0;
+	width:12%;
+}
+
+#c2 div ul li img.tweet{
+	margin: 0 4%;
+	padding:0 0 1% 0;
+	width:12%;
+}
+
+#foter{
+	background-color:#272525;
+	width:100%;
+	height:30%;
+	margin: 0;
+	padding:0;
+}
+
+#foter div{
+	margin : 0 auto;
+	width:70%;
+	padding:0;
+}
+
+#foter div a.foot{
+	padding : 0 0 0 15%;
+	margin: 0 auto;
+}
+
+#foter div a.foot img{
+	padding : 0 0 0 20%;
+	margin: 0 auto;
+	width: 45%;
+}
+
+.modal {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    padding-top: 150px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-image:url(../images/pop-up-faq-bg.jpg); /* Fallback color */
+    background-color: rgba(0,0,0,0.8); /* Black w/ opacity */
+	background-size:100% 100%;
+}
+
+.modal-tos {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    padding-top: 150px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-image:url(../images/popup-tos-bg.png); /* Fallback color */
+    background-color: rgba(0,0,0,0.8); /* Black w/ opacity */
+	background-size:100% 100%;
+}
+
+.modal-jobs {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    padding-top: 150px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-image:url(../images/popup-jobs-bg.jpg); /* Fallback color */
+    background-color: rgba(0,0,0,0.8); /* Black w/ opacity */
+	background-size:100% 100%;
+}
+
+.modal-pp {
+    display: none; /* Hidden by default */
+    position: fixed; /* Stay in place */
+    z-index: 1; /* Sit on top */
+    padding-top: 150px; /* Location of the box */
+    left: 0;
+    top: 0;
+    width: 100%; /* Full width */
+    height: 100%; /* Full height */
+    overflow: auto; /* Enable scroll if needed */
+    background-image:url(../images/popup-pp-bg.jpg); /* Fallback color */
+    background-color: rgba(0,0,0,0.8); /* Black w/ opacity */
+	background-size:100% 100%;
+}
+
+
+/* Modal Content */
+.modal-content {
+    position: relative;
+    background-color: #fefefe;
+    margin: auto;
+    padding: 0 5% 0 5%;
+    border: 1px solid #888;
+    width: 80%;
+    box-shadow: 0 4px 8px 0 rgba(0,0,0,0.2),0 6px 20px 0 rgba(0,0,0,0.19);
+    -webkit-animation-name: animatetop;
+    -webkit-animation-duration: 0.4s;
+    animation-name: animatetop;
+    animation-duration: 0.4s;
+	text-align:justify;
+}
+
+/* Add Animation */
+@-moz-keyframes animatetop {
+    from {bottom:-300px; opacity:0} 
+    to {bottom:0; opacity:1}
+}
+
+@-webkit-keyframes animatetop {
+    from {bottom:-300px; opacity:0} 
+    to {bottom:0; opacity:1}
+}
+
+@keyframes animatetop {
+    from {bottom:-300px; opacity:0}
+    to {bottom:0; opacity:1}
+}
+
+.modal-body {padding: 2px 16px;}
+
+
+
+
+/*Presets*/
+
+#logosmi{
+	width : 50%;
+}
+
+#header-nav{
+	margin : 10% 0 0 50%;
+	color:#fff;
+}
+
+
+#tagline{
+
+}
+
+h4:before{
+  display: inline-block;
+  content: "";
+  height: 1px;
+  background: #fff;
+  position: absolute;
+  width: 2%;
+  margin-top: 12px;
+  margin-left: 0;
+}
+
+#aboutus1{
+	padding: 0 0 0 5%;
+}
+
+#aboutus2{
+	width: 80%;
+	padding: 5% 0 0 0;
+	margin: 0;
+	float:right;
+}
+
+#aboutus3{
+	width: 100%;
+	padding: 0 10% 5% 0;
+	margin: 4% 2% 0 0;
+	float:left;
+}
+
+#duns{
+	margin: 0 0 0 -2%;
+	float:left;
+	padding-bottom:0;
+	text-align:right;
+}
+
+#support-msi{
+	margin:10% 0 10% 35%;
+	padding:0;
+	width:30%;
+	text-align:center;
+	border:0.5px solid white;
+}
+
+#support-row{
+	width:50%;
+	margin: 0 0 0 25%;
+}
+
+#contact-us-title{
+	padding-bottom:5%;
+}
+
+#sosmed{
+	margin:2% 0 0;
+    padding: 0 6%;
+}
+
+#sosmed ul{
+	display:inline;
+}
+
+#sosmed ul li{
+	display:inline;
+	padding:0 5% 0 0;
+}
+
+#right{
+	text-align:right;
+}
+
+#footer-smi{
+	text-align:center;
+	font-size:12px;
+	color:white;
+	heigh:10%;
+	padding:1% 0;
+}
+
+#caption{
+	padding-top:3%;
+	padding-bottom:3%;
+}
+
+#caption-aboutus-right > h6{
+	text-align:right;
+	color:#000000;
+	font-size:14px;
+}
+
+#caption-aboutus-left > h6{
+	text-align:left;
+	color:#000000;
+	font-size:14px;
+}
+
+#caption-aboutus-bottom > h6{
+	text-align:left;
+	color:#000000;
+	font-size:14px;
+}
+
+#caption-aboutus-bottom2 > h6{
+	text-align:right;
+	color:#000000;
+	font-size:14px;
+	padding-top:20%;
+	padding-right:5%;
+}
+
+.btn-support{
+	background:none;
+    border:none;
+    margin:0;
+    padding:0;
+}
+
+#line2{
+	float:right;
+}
+
+#smi h6{
+	color:#000;
+	text-align:justify;
+	margin:0;
+	font-size:14px;
+	padding:8% 5%;	
+}
+
+
